@@ -1,0 +1,18 @@
+{
+  "name": "cloudhospital-meeting-crm",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-04",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cloudhospital-meeting-crm",
+      "database_id": "d9db8ffc-4c50-4efc-a2ee-a34d2849d7c5"
+    }
+  ],
+  "observability": { "enabled": true }
+}
